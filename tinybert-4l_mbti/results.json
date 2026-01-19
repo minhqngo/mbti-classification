@@ -1,0 +1,30 @@
+{
+  "model_name": "huawei-noah/TinyBERT_General_4L_312D",
+  "validation": {
+    "accuracy": 0.2997876857749469,
+    "f1_macro": 0.11684134298096246,
+    "f1_weighted": 0.29154023742895036
+  },
+  "test": {
+    "accuracy": 0.2945252945252945,
+    "f1_macro": 0.12629314228324104,
+    "f1_weighted": 0.26397571149051163
+  },
+  "dimensions": {
+    "E/I": 0.6933471933471933,
+    "S/N": 0.8597828597828597,
+    "T/F": 0.6771771771771772,
+    "J/P": 0.603026103026103
+  },
+  "config": {
+    "n_posts": 10,
+    "max_length": 384,
+    "stage1_epochs": 5,
+    "stage2_epochs": 12,
+    "batch_size": 32,
+    "use_cb_focal_loss": true,
+    "use_ldam": false,
+    "use_rdrop": true,
+    "use_hierarchical": true
+  }
+}

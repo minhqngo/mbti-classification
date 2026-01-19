@@ -1,0 +1,30 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "validation": {
+    "accuracy": 0.41443736730360936,
+    "f1_macro": 0.2746202515575476,
+    "f1_weighted": 0.40440348141880494
+  },
+  "test": {
+    "accuracy": 0.5553245553245554,
+    "f1_macro": 0.4623819036961399,
+    "f1_weighted": 0.5550003188941274
+  },
+  "dimensions": {
+    "E/I": 0.8305613305613305,
+    "S/N": 0.8831138831138832,
+    "T/F": 0.7912912912912913,
+    "J/P": 0.756987756987757
+  },
+  "config": {
+    "n_posts": 10,
+    "max_length": 512,
+    "stage1_epochs": 5,
+    "stage2_epochs": 15,
+    "batch_size": 16,
+    "use_cb_focal_loss": true,
+    "use_ldam": false,
+    "use_rdrop": true,
+    "use_hierarchical": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model_name": "huawei-noah/TinyBERT_General_6L_768D",
+  "validation": {
+    "accuracy": 0.35966029723991505,
+    "f1_macro": 0.17825421826929738,
+    "f1_weighted": 0.35927631459864134
+  },
+  "test": {
+    "accuracy": 0.4060984060984061,
+    "f1_macro": 0.26754797431916566,
+    "f1_weighted": 0.40666606486741064
+  },
+  "dimensions": {
+    "E/I": 0.7551397551397552,
+    "S/N": 0.8318318318318318,
+    "T/F": 0.7653037653037653,
+    "J/P": 0.7066297066297066
+  },
+  "config": {
+    "n_posts": 10,
+    "max_length": 512,
+    "stage1_epochs": 5,
+    "stage2_epochs": 14,
+    "batch_size": 16,
+    "use_cb_focal_loss": true,
+    "use_ldam": false,
+    "use_rdrop": true,
+    "use_hierarchical": true
+  }
+}
